@@ -1,0 +1,35 @@
+<div class="app-container">
+    <div class="phone-frame">
+        <div class="notch"></div>
+        <div class="screen" id="screen">
+            
+            <div class="icon-container">
+                <div class="lock-box">
+                    <svg viewBox="0 0 24 24" class="lock-icon">
+                        <path id="lockPath" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 5a3 3 0 0 1 6 0v3H9V7zm3 6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <h2 id="titleText">Enter OTP Code</h2>
+            <div class="subtitle" id="subtitleText">Verification required. Use mock pin 123456.</div>
+
+            <div class="otp-container" id="otpContainer">
+                <input type="text" class="otp-input" maxlength="1" inputmode="numeric" oninput="moveForward(this, 0)" onkeydown="moveBackward(event, 0)">
+                <input type="text" class="otp-input" maxlength="1" inputmode="numeric" oninput="moveForward(this, 1)" onkeydown="moveBackward(event, 1)">
+                <input type="text" class="otp-input" maxlength="1" inputmode="numeric" oninput="moveForward(this, 2)" onkeydown="moveBackward(event, 2)">
+                <input type="text" class="otp-input" maxlength="1" inputmode="numeric" oninput="moveForward(this, 3)" onkeydown="moveBackward(event, 3)">
+                <input type="text" class="otp-input" maxlength="1" inputmode="numeric" oninput="moveForward(this, 4)" onkeydown="moveBackward(event, 4)">
+                <input type="text" class="otp-input" maxlength="1" inputmode="numeric" oninput="moveForward(this, 5)" onkeydown="moveBackward(event, 5)">
+            </div>
+
+            <button class="verify-btn" id="verifyBtn">Auto-Verifying...</button>
+
+            <div class="timer-container">
+                <span>Resend code in <strong style="color: var(--gold)">24s</strong></span>
+            </div>
+
+            <p class="status-text">Secure verification complete!</p>
+        </div>
+    </div>
+</div>
